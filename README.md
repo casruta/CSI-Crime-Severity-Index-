@@ -22,8 +22,8 @@ In other words, while violent crime is often more costly in aggregate, non-viole
 
 - Canada's CSI **fell 34.5%** from 118.8 in 1998 to 77.9 in 2024, with a historic low
   of 66.9 in **2014**.
-- Since 2014 the index has been **drifting upward** — a trend that warrants monitoring.
-  The 2024 reading of 77.9 is the highest since 2015.
+- The index was above its 2014 low in 2024, but fell from 81.2 in 2023 to 77.9 in 2024 (about 4%),
+  according to the [original Statistics Canada release](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t001a-eng.htm).
 - **Violent crime** has declined more slowly than non-violent crime and is rising again
   post-2014, suggesting the recovery is uneven.
 
@@ -83,6 +83,8 @@ Gold = increased since baseline. Grey = decreased. Nunavut data begins 2000.
 ---
 
 ## Data Source
+
+See [CSI sources and verification](docs/csi-evidence.md) for the snapshot and offline check.
 
 | Field | Detail |
 |-------|--------|
