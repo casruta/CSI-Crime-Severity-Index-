@@ -37,6 +37,8 @@ In other words, while violent crime is often more costly in aggregate, non-viole
 
 **Separate 2025 update (not included in this repo's dataset or charts):** Statistics Canada's July 2026 release reports that the national CSI fell about 5% to 75.0 and the conventional crime rate fell about 2%. Shoplifting of $5,000 or less rose another 11%, while other non-motor-vehicle theft of $5,000 or less and mischief each fell 5%. Those changes use the revised 2024 figures from that same release. [Statistics Canada: 2025 release](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm) and [offence rates](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/t005a-eng.htm).
 
+**Edmonton metro area, 2025:** In the same release, the conventional police-reported crime rate rose 2% to 7,463 incidents per 100,000 people, while the CSI fell 7% to 95.6. The two measures moved in opposite directions in the same place and year. This does not show which offences changed locally or how residents felt. [Statistics Canada: 2025 metro-area results](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/t004a-eng.htm).
+
 ---
 
 ### By Province & Territory
