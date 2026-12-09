@@ -1,20 +1,16 @@
 # Crime Severity Canada
 
-Analysis of the **Statistics Canada Crime Severity Index (CSI)** from 1998 to 2024,
-covering all provinces, territories, and major census metropolitan areas (CMAs).
+A study of the Statistics Canada Crime Severity Index (CSI) and public perceptions of crime and safety in Canada. The police-reported crime analysis uses the archived 1998–2024 snapshot.
 
-First, given widespread concern about elevated crime levels, it may seem counterintuitive that some indicators suggest Canada is becoming “safer.” 
-This apparent mismatch often reflects differences in what is being measured (for example, severity, reporting, or the specific categories included) and how those measures are trending over time.
+## Provincial crime severity
 
-Second, even when it is non-violent, crime can still have a marginal effect on inflation through business operating costs. 
-Losses from theft, added spending on security, and additional labour (for example, staffing to deter theft or restricting access by placing goods behind glass) raise costs, some of which are ultimately passed on to consumers through higher prices.
+The project asks how total, violent, and non-violent CSI have changed in each province and territory, and which offences contributed to those changes where the evidence supports attribution.
 
-Readers familiar with the broader literature may also note that the total social cost of violent crime exceeds that of non-violent crime. 
-That is generally true, particularly at the administrative level, where policing, courts, and corrections generate substantial public-sector expenditures. 
-However, those costs do not always translate neatly into higher taxpayer burdens in the short run because they sit within public budgets and are influenced by revenue conditions, fiscal capacity, and reallocation decisions. 
-In other words, while violent crime is often more costly in aggregate, non-violent crime can be more directly visible in day-to-day pricing pressures because it feeds into business costs that are easier to pass through.
+## Public perceptions of crime
 
----
+The project asks how widespread the belief is that crime is rising or Canada is less safe, and what evidence explains those perceptions. Survey questions about neighbourhood crime, personal safety, and danger across Canada measure different things.
+
+Read the [analysis harness](docs/data-analysis-harness.md), [research tool selection guide](docs/TOOL_SELECTION.md), and [CSI evidence and verification notes](docs/csi-evidence.md).
 
 ## Key Findings
 
@@ -91,8 +87,7 @@ See [CSI sources and verification](docs/csi-evidence.md) for the snapshot and of
 | Publisher | Statistics Canada |
 | Table | Police-reported crime statistics, Crime Severity Index |
 | Coverage | 1998–2024 |
-| Raw shape | 22,908 rows × 15 columns |
-| File | `Raw Data/Severe Data.csv` |
+| Retained input | [Cleaned CSV](Clean%20Data/crime_severity_cleaned.csv), 22,908 rows × 7 columns |
 
 ---
 
@@ -101,8 +96,6 @@ See [CSI sources and verification](docs/csi-evidence.md) for the snapshot and of
 ```
 Crime Severity Canada/
 ├── README.md
-├── Raw Data/
-│   └── Severe Data.csv               ← original Statistics Canada export (unmodified)
 ├── Clean Data/
 │   └── crime_severity_cleaned.csv    ← cleaned, 7-column dataset
 ├── Analysis/
@@ -132,12 +125,13 @@ Crime Severity Canada/
 
 ## How to Run
 
-1. **Clean the data** — open `Notebooks/01_Data_Cleaning.ipynb`, Restart & Run All.
-   Saves `Clean Data/crime_severity_cleaned.csv`.
-2. **Run the analysis** — open `Analysis/02_Analysis.ipynb`, Restart & Run All.
-   Saves five PNGs to `Analysis/plots/`.
+Run the offline checks from the repository root.
 
-Requires Python with `pandas`, `numpy`, `matplotlib`, `seaborn`.
+```sh
+python scripts/check_csi_snapshot.py
+python -m unittest discover -s tests -v
+```
 
+Open `Analysis/02_Analysis.ipynb` with its working directory set to `Analysis/` to regenerate the existing plots from the committed cleaned CSV. The notebook uses `pandas`, `numpy`, `matplotlib`, and `seaborn`.
 
-
+`Notebooks/01_Data_Cleaning.ipynb` documents the original cleaning procedure. Rebuilding from raw requires the original archived export, which is absent from this checkout.
