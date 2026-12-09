@@ -1,137 +1,57 @@
-# Crime Severity Canada
+# Crime severity and perceptions in Canada
 
-A study of the Statistics Canada Crime Severity Index (CSI) and public perceptions of crime and safety in Canada. The police-reported crime analysis uses the archived 1998–2024 snapshot.
+This project asks how police-reported crime severity has changed across provinces and territories, which offences explain those changes, and why Canadians may feel the country has become more dangerous.
+
+The crime analysis uses the 1998–2024 snapshot from Statistics Canada’s July 22, 2025 release. Statistics Canada's Crime Severity Index (CSI) combines the volume of police-reported incidents with offence weights based on sentencing data. The national index reference is 2006 = 100. Counts, rates per 100,000 residents, self-reported victimization, and perceived safety each answer different questions. [Statistics Canada methodology](https://www.statcan.gc.ca/en/statistical-programs/document/3302_D16_V1)
 
 ## Provincial crime severity
 
-The project asks how total, violent, and non-violent CSI have changed in each province and territory, and which offences contributed to those changes where the evidence supports attribution.
+Canada's total CSI fell from **81.2 in 2023 to 77.9 in 2024**, about 4%, and was still **16% above its 2014 low**. In 2024, violent CSI was 99.9, above 97.8 in 1998, while non-violent CSI fell from 126.9 to 69.8 over the same period. [National series](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/cg-a001-eng.htm) · [Provincial and territorial release table](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t003a-eng.htm)
+
+![Total, violent, and non-violent police-reported CSI in Canada from 1998 to 2024. All three reached a low in 2014. Violent CSI then rose from 70.7 to 99.9 in 2024, while non-violent CSI rose from 65.4 to 69.8.](Analysis/plots/06_national_csi_series.png)
+
+[Download the exact national chart data](Analysis/plots/06_national_csi_series.csv)
+
+### Provincial and territorial rankings
+
+| Province or territory | 2024 total CSI | Change from 2023 |
+| --- | ---: | ---: |
+| Northwest Territories | 526.9 | +9% |
+| Nunavut | 415.2 | −4% |
+| Yukon | 209.2 | −4% |
+| Saskatchewan | 153.9 | −5% |
+| Manitoba | 141.2 | −4% |
+| Alberta | 95.6 | −9% |
+| British Columbia | 93.0 | −11% |
+| Newfoundland and Labrador | 89.3 | +2% |
+| New Brunswick | 84.5 | −4% |
+| Nova Scotia | 75.5 | +1% |
+| Prince Edward Island | 72.6 | −2% |
+| Quebec | 63.0 | +1% |
+| Ontario | 60.7 | −1% |
+
+Total CSI fell in **10 of 13 provinces and territories** between 2000 and 2024. It rose in all 13 between 2014 and 2024. Alberta’s total CSI fell 9% from 2023 to 2024 and was 9% higher than in 2014. Statistics Canada identified non-violent offences, including breaking and entering and motor vehicle theft, among the main contributors to the national decline in 2024. The [provincial and territorial profiles](docs/csi-provincial-profiles.md) document local offence evidence and where the available release supports attribution. [Archived release](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/dq250722a-eng.htm)
 
 ## Public perceptions of crime
 
-The project asks how widespread the belief is that crime is rising or Canada is less safe, and what evidence explains those perceptions. Survey questions about neighbourhood crime, personal safety, and danger across Canada measure different things.
+- **Danger across Canada.** In a January 2026 CSIS survey, **52%** of respondents said Canada was more dangerous than five years earlier. The question asked about overall danger in a survey about national security. In its telephone series, 49% answered this way in 2026, compared with 54% in 2025 and 25% in 2021. [CSIS survey](https://epe.lac-bac.gc.ca/100/200/301/pwgsc-tpsgc/por-ef/canadian_security_intelligence_service/2026/074-25-e/074-25_report.html?nodisclaimer=1)
+- **The national crime rate.** In the 2016 National Justice Survey, **45%** said Canada's crime rate had risen in the previous five years, the most common answer. The share was 58% among respondents who reported experiencing violent crime. [National Justice Survey](https://publications.gc.ca/collections/collection_2018/jus/J4-52-2017-eng.pdf#page=27)
+- **Crime near home.** In Statistics Canada's 2019 victimization survey, **19.1%** said crime in their own neighbourhood had increased over the previous five years and **73.6%** said it had stayed about the same. [Statistics Canada survey table](https://www150.statcan.gc.ca/n1/pub/85-002-x/2021001/article/00014/tbl/tbl08-eng.htm)
 
-Read the [analysis harness](docs/data-analysis-harness.md), [research tool selection guide](docs/TOOL_SELECTION.md), and [CSI evidence and verification notes](docs/csi-evidence.md).
+The latest comparable national crime-rate perception estimate identified here is from 2016.
 
-## Key Findings
+Offences people encounter can follow a different path from the national index. The police-reported rate of shoplifting of $5,000 or under rose 14% in 2024 while Canada's total CSI fell. The [perception research](docs/crime-perception.md) compares that evidence with survey findings and examines personal victimization, visible disorder, and exposure to crime coverage as possible influences. [Archived 2024 release](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/dq250722a-eng.htm)
 
-### National
+## Reproduce the analysis
 
-- Canada's CSI **fell 34.5%** from 118.8 in 1998 to 77.9 in 2024, with a historic low
-  of 66.9 in **2014**.
-- The index was above its 2014 low in 2024, but fell from 81.2 in 2023 to 77.9 in 2024 (about 4%),
-  according to the [original Statistics Canada release](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t001a-eng.htm).
-- **Violent crime** has declined more slowly than non-violent crime and is rising again
-  post-2014, suggesting the recovery is uneven.
-
----
-
-### By Province & Territory
-
-| Geography | 2024 CSI | Direction since 1998 | Standout finding |
-|-----------|----------|----------------------|-----------------|
-| **Northwest Territories** | **527** | ▲ +97 % | Highest in Canada by a wide margin; CSI nearly doubled since 1998 — a persistent and worsening crisis |
-| **Nunavut** | **415** | ▲ elevated | Second highest; near its all-time peak, reflecting deep structural challenges |
-| **Yukon** | **209** | ▼ declining | Remains very high but has pulled back from its peak of ~268 |
-| **Saskatchewan** | **154** | ▲ rising | Highest among the 10 provinces — nearly **double** the national average; has been trending upward since the early 2000s |
-| **Manitoba** | **141** | → flat | Persistently elevated; as expected|
-| **Alberta** | **96** | ▼ declining | Slightly above national average but meaningful long-run improvement |
-| **British Columbia** | **93** | ▼▼ major decline | Largest absolute fall among provinces, dropping from ~167 to 93 (−44 %) |
-| **Newfoundland & Labrador** | **89** | ▲ rising recently | Near its all-time high; recent worsening after years of improvement |
-| **New Brunswick** | **85** | ▼ gradual | Slightly above national average; slow but steady improvement |
-| **Nova Scotia** | **75** | ▼ improving | Below national average; solid long-run decline |
-| **Prince Edward Island** | **73** | ▼ improving | Consistently one of the safer provinces |
-| **Quebec** | **63** | ▼▼ major decline | Fell nearly 44 % from its peak; among the strongest performers nationally |
-| **Ontario** | **61** | ▼▼ major decline | **Lowest CSI among all provinces** — 22 % below the national average |
-
-> CSI is indexed to 2006 = 100. Values above 100 indicate more/more-serious crime than 2006.
-
----
-
-## Visualisations
-
-### 1 — National Trend (1998–2024)
-![National CSI Trend](Analysis/plots/01_national_trend.png)
-
----
-
-### 2 — Provincial & Territorial Trends
-![Provincial Trends](Analysis/plots/02_provincial_trends.png)
-
-Gold lines = territories (NWT, Nunavut, Yukon). Dashed = national average.
-
----
-
-### 3 — 2024 Rankings
-![2024 Rankings](Analysis/plots/03_2024_rankings.png)
-
----
-
-### 4 — Change from 1998 to 2024
-![Change 1998-2024](Analysis/plots/04_change_1998_2024.png)
-
-Gold = increased since baseline. Grey = decreased. Nunavut data begins 2000.
-
----
-
-### 5 — Violent vs Non-Violent CSI (National)
-![Violent vs Non-Violent](Analysis/plots/05_violent_nonviolent.png)
-
----
-
-## Data Source
-
-See [CSI sources and verification](docs/csi-evidence.md) for the snapshot and offline check.
-
-| Field | Detail |
-|-------|--------|
-| Publisher | Statistics Canada |
-| Table | Police-reported crime statistics, Crime Severity Index |
-| Coverage | 1998–2024 |
-| Retained input | [Cleaned CSV](Clean%20Data/crime_severity_cleaned.csv), 22,908 rows × 7 columns |
-
----
-
-## Folder Structure
-
-```
-Crime Severity Canada/
-├── README.md
-├── Clean Data/
-│   └── crime_severity_cleaned.csv    ← cleaned, 7-column dataset
-├── Analysis/
-│   ├── 02_Analysis.ipynb             ← seaborn trend plots
-│   └── plots/                        ← exported PNGs (generated by notebook)
-└── Notebooks/
-    └── 01_Data_Cleaning.ipynb        ← full cleaning pipeline
-```
-
----
-
-## Cleaning Steps
-
-| Step | Issue | Fix |
-|------|-------|-----|
-| 1 | `VALUE` stores missing entries as empty strings | Replace with `NaN` |
-| 2 | `VALUE` stored as `object` dtype | Cast to `float64` |
-| 3 | `REF_DATE` stored as string year | Cast to `int64` |
-| 4 | `GEO` has trailing codes e.g. `"Alberta [48]"` | Strip `[xx]` with regex |
-| 5 | Nearly-empty columns: `STATUS`, `SYMBOL`, `TERMINATED` | Drop |
-| 6 | Redundant metadata: `SCALAR_FACTOR`, `SCALAR_ID`, `UOM_ID`, `DGUID`, `COORDINATE` | Drop |
-| 7 | Column names verbose / inconsistent | Rename to snake_case |
-
-**Result**: 22,908 rows × 7 columns (`year`, `geography`, `metric`, `unit`, `vector`, `value`, `decimals`).
-
----
-
-## How to Run
-
-Run the offline checks from the repository root.
+Run these commands from the repository root.
 
 ```sh
 python scripts/check_csi_snapshot.py
 python -m unittest discover -s tests -v
+python scripts/build_csi_profiles.py --check
+python -m pip install -r requirements-charts.txt
+python scripts/plot_national_csi.py
 ```
 
-Open `Analysis/02_Analysis.ipynb` with its working directory set to `Analysis/` to regenerate the existing plots from the committed cleaned CSV. The notebook uses `pandas`, `numpy`, `matplotlib`, and `seaborn`.
-
-`Notebooks/01_Data_Cleaning.ipynb` documents the original cleaning procedure. Rebuilding from raw requires the original archived export, which is absent from this checkout.
+The commands use the [committed cleaned CSV](Clean%20Data/crime_severity_cleaned.csv). A raw rebuild requires the original archived export, which is absent from this checkout. See the [source checks](docs/csi-evidence.md) and [analysis harness](docs/data-analysis-harness.md) for evidence and reproduction details.
