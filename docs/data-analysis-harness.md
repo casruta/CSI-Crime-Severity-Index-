@@ -34,6 +34,15 @@ Use this short approval brief:
 - For charts published in a GitHub README or a dark-themed site, use a shared dark canvas and matching plot area; avoid white backgrounds. Use one sans-serif font, consistent title/label sizes, ample margins, discreet gridlines and a limited palette. Keep ordinary text at 4.5:1 contrast or higher and essential marks at 3:1 or higher against adjacent backgrounds. Distinguish series with patterns, shapes, or labels as well as colour. Inspect the actual static exports at normal and narrow display widths before publishing; use the repository's theme tokens rather than inheriting renderer defaults.
 - Keep the analytical data separate from styling. Use the repository's documented build and existing tests. Where applicable, verify that coverage, labels, source fields, and values agree across outputs, then inspect the rendered result at its intended reading size.
 
+### GitHub README report
+
+When publishing a data analysis on GitHub, use the adopting repository's root `README.md` as the complete report. State the research questions and the answers the evidence supports. Organize the results around those questions and identify any part the available data leaves unresolved.
+
+- Include every final visualization and results table in the README body where it supports a finding. Use a readable static view for an interactive figure and link to its interactive version. Link to notebooks, code, and supporting material for reproduction and additional detail.
+- Give each figure or table an informative title or caption and explain the pattern, comparison, or uncertainty it shows. Provide meaningful alt text for figures and link the exact plotted or tabulated data and its source. State units, coverage, comparison period, and any scale or baseline the reader needs to interpret the result.
+- Write at an academic standard. Identify the dataset, publisher, release, and series, and explain how the sample or coverage, definitions, denominators, transformations, and calculations affect interpretation. Report uncertainty, limitations, and alternative explanations where the design supports them. Distinguish descriptive comparisons and associations from causal estimates.
+- Include enough methods, findings, and limitations for a reader to assess the answers in the README. Link to executable code, data, and any detailed methods or appendices so a reader can reproduce or audit each result.
+
 ### Writing and editorial style
 
 The text below reproduces the editorial sections of Janak Alford's [Velocity White Papers Volume Two style guide](https://github.com/GovAlta/THE-VELOCITY-WHITE-PAPERS/blob/ab4ce6dea46b9a02c065391797e9ffeefcd1446d/style-guide/01-style-guide.md) under the Government of Alberta's MIT license.
@@ -241,6 +250,7 @@ SOFTWARE.
 
 ## 4. Review and hand off
 
+- For a GitHub report, check the rendered README against the final figure inventory and research questions. Verify that every final visualization appears in the report and that its interpretation, data, source, and limitation links work.
 - Fix only authorized, evidence-backed issues. Rerun the failing check after each fix, with at most two corrective attempts. Stop if evidence is missing or conflicting, or the fix would require an unapproved change to inputs or methodology or a weaker test.
 - Report what changed, what passed, and what remains unverified. Have a human reviewer confirm changed source values or methods against the original publication. Passing tests are not proof that the correct source or methodology was selected.
 

@@ -1,0 +1,351 @@
+year,geography,metric,unit,vector,value
+2000,Alberta,Crime severity index,Index,v44312653,111.29
+2001,Alberta,Crime severity index,Index,v44312653,114.81
+2002,Alberta,Crime severity index,Index,v44312653,116.27
+2003,Alberta,Crime severity index,Index,v44312653,124.83
+2004,Alberta,Crime severity index,Index,v44312653,124.08
+2005,Alberta,Crime severity index,Index,v44312653,121.93
+2006,Alberta,Crime severity index,Index,v44312653,115.6
+2007,Alberta,Crime severity index,Index,v44312653,114.4
+2008,Alberta,Crime severity index,Index,v44312653,112.0
+2009,Alberta,Crime severity index,Index,v44312653,105.59
+2010,Alberta,Crime severity index,Index,v44312653,98.18
+2011,Alberta,Crime severity index,Index,v44312653,87.52
+2012,Alberta,Crime severity index,Index,v44312653,86.13
+2013,Alberta,Crime severity index,Index,v44312653,85.31
+2014,Alberta,Crime severity index,Index,v44312653,87.55
+2015,Alberta,Crime severity index,Index,v44312653,104.49
+2016,Alberta,Crime severity index,Index,v44312653,106.0
+2017,Alberta,Crime severity index,Index,v44312653,112.16
+2018,Alberta,Crime severity index,Index,v44312653,113.81
+2019,Alberta,Crime severity index,Index,v44312653,120.34
+2020,Alberta,Crime severity index,Index,v44312653,109.01
+2021,Alberta,Crime severity index,Index,v44312653,101.55
+2022,Alberta,Crime severity index,Index,v44312653,105.23
+2023,Alberta,Crime severity index,Index,v44312653,104.87
+2024,Alberta,Crime severity index,Index,v44312653,95.63
+2000,British Columbia,Crime severity index,Index,v44312671,144.65
+2001,British Columbia,Crime severity index,Index,v44312671,146.64
+2002,British Columbia,Crime severity index,Index,v44312671,148.1
+2003,British Columbia,Crime severity index,Index,v44312671,154.69
+2004,British Columbia,Crime severity index,Index,v44312671,153.38
+2005,British Columbia,Crime severity index,Index,v44312671,146.31
+2006,British Columbia,Crime severity index,Index,v44312671,139.79
+2007,British Columbia,Crime severity index,Index,v44312671,132.42
+2008,British Columbia,Crime severity index,Index,v44312671,121.81
+2009,British Columbia,Crime severity index,Index,v44312671,111.85
+2010,British Columbia,Crime severity index,Index,v44312671,104.13
+2011,British Columbia,Crime severity index,Index,v44312671,96.7
+2012,British Columbia,Crime severity index,Index,v44312671,94.53
+2013,British Columbia,Crime severity index,Index,v44312671,87.71
+2014,British Columbia,Crime severity index,Index,v44312671,90.18
+2015,British Columbia,Crime severity index,Index,v44312671,92.65
+2016,British Columbia,Crime severity index,Index,v44312671,91.69
+2017,British Columbia,Crime severity index,Index,v44312671,87.06
+2018,British Columbia,Crime severity index,Index,v44312671,88.65
+2019,British Columbia,Crime severity index,Index,v44312671,103.95
+2020,British Columbia,Crime severity index,Index,v44312671,97.02
+2021,British Columbia,Crime severity index,Index,v44312671,96.44
+2022,British Columbia,Crime severity index,Index,v44312671,100.34
+2023,British Columbia,Crime severity index,Index,v44312671,104.26
+2024,British Columbia,Crime severity index,Index,v44312671,92.98
+2000,Canada,Crime severity index,Index,v44312461,106.73
+2001,Canada,Crime severity index,Index,v44312461,105.3
+2002,Canada,Crime severity index,Index,v44312461,104.14
+2003,Canada,Crime severity index,Index,v44312461,106.84
+2004,Canada,Crime severity index,Index,v44312461,104.11
+2005,Canada,Crime severity index,Index,v44312461,101.33
+2006,Canada,Crime severity index,Index,v44312461,100.0
+2007,Canada,Crime severity index,Index,v44312461,95.28
+2008,Canada,Crime severity index,Index,v44312461,90.57
+2009,Canada,Crime severity index,Index,v44312461,87.77
+2010,Canada,Crime severity index,Index,v44312461,82.94
+2011,Canada,Crime severity index,Index,v44312461,77.61
+2012,Canada,Crime severity index,Index,v44312461,75.51
+2013,Canada,Crime severity index,Index,v44312461,68.92
+2014,Canada,Crime severity index,Index,v44312461,66.9
+2015,Canada,Crime severity index,Index,v44312461,70.39
+2016,Canada,Crime severity index,Index,v44312461,72.01
+2017,Canada,Crime severity index,Index,v44312461,73.6
+2018,Canada,Crime severity index,Index,v44312461,75.6
+2019,Canada,Crime severity index,Index,v44312461,79.72
+2020,Canada,Crime severity index,Index,v44312461,73.92
+2021,Canada,Crime severity index,Index,v44312461,74.87
+2022,Canada,Crime severity index,Index,v44312461,78.77
+2023,Canada,Crime severity index,Index,v44312461,81.2
+2024,Canada,Crime severity index,Index,v44312461,77.89
+2000,Manitoba,Crime severity index,Index,v44312623,149.52
+2001,Manitoba,Crime severity index,Index,v44312623,152.5
+2002,Manitoba,Crime severity index,Index,v44312623,148.31
+2003,Manitoba,Crime severity index,Index,v44312623,161.32
+2004,Manitoba,Crime severity index,Index,v44312623,163.36
+2005,Manitoba,Crime severity index,Index,v44312623,156.7
+2006,Manitoba,Crime severity index,Index,v44312623,155.91
+2007,Manitoba,Crime severity index,Index,v44312623,150.75
+2008,Manitoba,Crime severity index,Index,v44312623,129.88
+2009,Manitoba,Crime severity index,Index,v44312623,137.65
+2010,Manitoba,Crime severity index,Index,v44312623,127.31
+2011,Manitoba,Crime severity index,Index,v44312623,115.99
+2012,Manitoba,Crime severity index,Index,v44312623,114.46
+2013,Manitoba,Crime severity index,Index,v44312623,100.7
+2014,Manitoba,Crime severity index,Index,v44312623,96.68
+2015,Manitoba,Crime severity index,Index,v44312623,106.29
+2016,Manitoba,Crime severity index,Index,v44312623,115.38
+2017,Manitoba,Crime severity index,Index,v44312623,119.04
+2018,Manitoba,Crime severity index,Index,v44312623,126.17
+2019,Manitoba,Crime severity index,Index,v44312623,139.64
+2020,Manitoba,Crime severity index,Index,v44312623,125.89
+2021,Manitoba,Crime severity index,Index,v44312623,128.62
+2022,Manitoba,Crime severity index,Index,v44312623,146.76
+2023,Manitoba,Crime severity index,Index,v44312623,146.74
+2024,Manitoba,Crime severity index,Index,v44312623,141.24
+2000,New Brunswick,Crime severity index,Index,v44312497,84.83
+2001,New Brunswick,Crime severity index,Index,v44312497,83.44
+2002,New Brunswick,Crime severity index,Index,v44312497,84.55
+2003,New Brunswick,Crime severity index,Index,v44312497,87.79
+2004,New Brunswick,Crime severity index,Index,v44312497,87.92
+2005,New Brunswick,Crime severity index,Index,v44312497,79.52
+2006,New Brunswick,Crime severity index,Index,v44312497,74.21
+2007,New Brunswick,Crime severity index,Index,v44312497,70.8
+2008,New Brunswick,Crime severity index,Index,v44312497,71.75
+2009,New Brunswick,Crime severity index,Index,v44312497,70.68
+2010,New Brunswick,Crime severity index,Index,v44312497,69.16
+2011,New Brunswick,Crime severity index,Index,v44312497,66.21
+2012,New Brunswick,Crime severity index,Index,v44312497,68.03
+2013,New Brunswick,Crime severity index,Index,v44312497,60.04
+2014,New Brunswick,Crime severity index,Index,v44312497,56.02
+2015,New Brunswick,Crime severity index,Index,v44312497,62.41
+2016,New Brunswick,Crime severity index,Index,v44312497,61.56
+2017,New Brunswick,Crime severity index,Index,v44312497,68.75
+2018,New Brunswick,Crime severity index,Index,v44312497,72.99
+2019,New Brunswick,Crime severity index,Index,v44312497,80.22
+2020,New Brunswick,Crime severity index,Index,v44312497,83.33
+2021,New Brunswick,Crime severity index,Index,v44312497,87.44
+2022,New Brunswick,Crime severity index,Index,v44312497,87.44
+2023,New Brunswick,Crime severity index,Index,v44312497,87.78
+2024,New Brunswick,Crime severity index,Index,v44312497,84.53
+2000,Newfoundland and Labrador,Crime severity index,Index,v44312467,70.12
+2001,Newfoundland and Labrador,Crime severity index,Index,v44312467,69.07
+2002,Newfoundland and Labrador,Crime severity index,Index,v44312467,71.38
+2003,Newfoundland and Labrador,Crime severity index,Index,v44312467,74.44
+2004,Newfoundland and Labrador,Crime severity index,Index,v44312467,79.33
+2005,Newfoundland and Labrador,Crime severity index,Index,v44312467,78.56
+2006,Newfoundland and Labrador,Crime severity index,Index,v44312467,73.13
+2007,Newfoundland and Labrador,Crime severity index,Index,v44312467,75.32
+2008,Newfoundland and Labrador,Crime severity index,Index,v44312467,71.08
+2009,Newfoundland and Labrador,Crime severity index,Index,v44312467,71.46
+2010,Newfoundland and Labrador,Crime severity index,Index,v44312467,78.65
+2011,Newfoundland and Labrador,Crime severity index,Index,v44312467,71.85
+2012,Newfoundland and Labrador,Crime severity index,Index,v44312467,68.0
+2013,Newfoundland and Labrador,Crime severity index,Index,v44312467,68.47
+2014,Newfoundland and Labrador,Crime severity index,Index,v44312467,62.36
+2015,Newfoundland and Labrador,Crime severity index,Index,v44312467,65.78
+2016,Newfoundland and Labrador,Crime severity index,Index,v44312467,69.53
+2017,Newfoundland and Labrador,Crime severity index,Index,v44312467,63.34
+2018,Newfoundland and Labrador,Crime severity index,Index,v44312467,64.5
+2019,Newfoundland and Labrador,Crime severity index,Index,v44312467,71.34
+2020,Newfoundland and Labrador,Crime severity index,Index,v44312467,68.83
+2021,Newfoundland and Labrador,Crime severity index,Index,v44312467,76.87
+2022,Newfoundland and Labrador,Crime severity index,Index,v44312467,82.13
+2023,Newfoundland and Labrador,Crime severity index,Index,v44312467,87.74
+2024,Newfoundland and Labrador,Crime severity index,Index,v44312467,89.25
+2000,Northwest Territories,Crime severity index,Index,v44312701,251.87
+2001,Northwest Territories,Crime severity index,Index,v44312701,260.35
+2002,Northwest Territories,Crime severity index,Index,v44312701,297.18
+2003,Northwest Territories,Crime severity index,Index,v44312701,339.39
+2004,Northwest Territories,Crime severity index,Index,v44312701,353.37
+2005,Northwest Territories,Crime severity index,Index,v44312701,343.37
+2006,Northwest Territories,Crime severity index,Index,v44312701,315.99
+2007,Northwest Territories,Crime severity index,Index,v44312701,335.75
+2008,Northwest Territories,Crime severity index,Index,v44312701,342.89
+2009,Northwest Territories,Crime severity index,Index,v44312701,326.15
+2010,Northwest Territories,Crime severity index,Index,v44312701,348.13
+2011,Northwest Territories,Crime severity index,Index,v44312701,342.03
+2012,Northwest Territories,Crime severity index,Index,v44312701,338.13
+2013,Northwest Territories,Crime severity index,Index,v44312701,315.04
+2014,Northwest Territories,Crime severity index,Index,v44312701,290.16
+2015,Northwest Territories,Crime severity index,Index,v44312701,321.91
+2016,Northwest Territories,Crime severity index,Index,v44312701,297.53
+2017,Northwest Territories,Crime severity index,Index,v44312701,311.11
+2018,Northwest Territories,Crime severity index,Index,v44312701,328.56
+2019,Northwest Territories,Crime severity index,Index,v44312701,394.5
+2020,Northwest Territories,Crime severity index,Index,v44312701,422.13
+2021,Northwest Territories,Crime severity index,Index,v44312701,412.45
+2022,Northwest Territories,Crime severity index,Index,v44312701,450.48
+2023,Northwest Territories,Crime severity index,Index,v44312701,481.35
+2024,Northwest Territories,Crime severity index,Index,v44312701,526.92
+2000,Nova Scotia,Crime severity index,Index,v44312485,95.26
+2001,Nova Scotia,Crime severity index,Index,v44312485,92.53
+2002,Nova Scotia,Crime severity index,Index,v44312485,93.91
+2003,Nova Scotia,Crime severity index,Index,v44312485,101.44
+2004,Nova Scotia,Crime severity index,Index,v44312485,106.73
+2005,Nova Scotia,Crime severity index,Index,v44312485,102.1
+2006,Nova Scotia,Crime severity index,Index,v44312485,101.14
+2007,Nova Scotia,Crime severity index,Index,v44312485,91.93
+2008,Nova Scotia,Crime severity index,Index,v44312485,84.15
+2009,Nova Scotia,Crime severity index,Index,v44312485,83.99
+2010,Nova Scotia,Crime severity index,Index,v44312485,83.62
+2011,Nova Scotia,Crime severity index,Index,v44312485,79.48
+2012,Nova Scotia,Crime severity index,Index,v44312485,76.88
+2013,Nova Scotia,Crime severity index,Index,v44312485,70.06
+2014,Nova Scotia,Crime severity index,Index,v44312485,66.79
+2015,Nova Scotia,Crime severity index,Index,v44312485,63.26
+2016,Nova Scotia,Crime severity index,Index,v44312485,62.31
+2017,Nova Scotia,Crime severity index,Index,v44312485,66.14
+2018,Nova Scotia,Crime severity index,Index,v44312485,65.33
+2019,Nova Scotia,Crime severity index,Index,v44312485,66.03
+2020,Nova Scotia,Crime severity index,Index,v44312485,71.62
+2021,Nova Scotia,Crime severity index,Index,v44312485,71.6
+2022,Nova Scotia,Crime severity index,Index,v44312485,74.81
+2023,Nova Scotia,Crime severity index,Index,v44312485,74.41
+2024,Nova Scotia,Crime severity index,Index,v44312485,75.45
+2000,Nunavut,Crime severity index,Index,v44312707,250.29
+2001,Nunavut,Crime severity index,Index,v44312707,288.92
+2002,Nunavut,Crime severity index,Index,v44312707,318.52
+2003,Nunavut,Crime severity index,Index,v44312707,360.78
+2004,Nunavut,Crime severity index,Index,v44312707,372.17
+2005,Nunavut,Crime severity index,Index,v44312707,327.16
+2006,Nunavut,Crime severity index,Index,v44312707,279.91
+2007,Nunavut,Crime severity index,Index,v44312707,315.99
+2008,Nunavut,Crime severity index,Index,v44312707,326.51
+2009,Nunavut,Crime severity index,Index,v44312707,332.89
+2010,Nunavut,Crime severity index,Index,v44312707,343.08
+2011,Nunavut,Crime severity index,Index,v44312707,315.11
+2012,Nunavut,Crime severity index,Index,v44312707,318.23
+2013,Nunavut,Crime severity index,Index,v44312707,286.0
+2014,Nunavut,Crime severity index,Index,v44312707,283.68
+2015,Nunavut,Crime severity index,Index,v44312707,275.19
+2016,Nunavut,Crime severity index,Index,v44312707,294.84
+2017,Nunavut,Crime severity index,Index,v44312707,299.65
+2018,Nunavut,Crime severity index,Index,v44312707,323.95
+2019,Nunavut,Crime severity index,Index,v44312707,369.46
+2020,Nunavut,Crime severity index,Index,v44312707,374.91
+2021,Nunavut,Crime severity index,Index,v44312707,390.56
+2022,Nunavut,Crime severity index,Index,v44312707,384.15
+2023,Nunavut,Crime severity index,Index,v44312707,434.68
+2024,Nunavut,Crime severity index,Index,v44312707,415.23
+2000,Ontario,Crime severity index,Index,v44312551,89.04
+2001,Ontario,Crime severity index,Index,v44312551,86.54
+2002,Ontario,Crime severity index,Index,v44312551,84.54
+2003,Ontario,Crime severity index,Index,v44312551,83.15
+2004,Ontario,Crime severity index,Index,v44312551,78.2
+2005,Ontario,Crime severity index,Index,v44312551,76.96
+2006,Ontario,Crime severity index,Index,v44312551,78.57
+2007,Ontario,Crime severity index,Index,v44312551,74.5
+2008,Ontario,Crime severity index,Index,v44312551,70.94
+2009,Ontario,Crime severity index,Index,v44312551,69.3
+2010,Ontario,Crime severity index,Index,v44312551,65.58
+2011,Ontario,Crime severity index,Index,v44312551,61.17
+2012,Ontario,Crime severity index,Index,v44312551,59.04
+2013,Ontario,Crime severity index,Index,v44312551,52.58
+2014,Ontario,Crime severity index,Index,v44312551,49.93
+2015,Ontario,Crime severity index,Index,v44312551,51.05
+2016,Ontario,Crime severity index,Index,v44312551,53.29
+2017,Ontario,Crime severity index,Index,v44312551,56.32
+2018,Ontario,Crime severity index,Index,v44312551,60.32
+2019,Ontario,Crime severity index,Index,v44312551,60.87
+2020,Ontario,Crime severity index,Index,v44312551,55.41
+2021,Ontario,Crime severity index,Index,v44312551,56.04
+2022,Ontario,Crime severity index,Index,v44312551,58.83
+2023,Ontario,Crime severity index,Index,v44312551,61.54
+2024,Ontario,Crime severity index,Index,v44312551,60.69
+2000,Prince Edward Island,Crime severity index,Index,v44312479,76.33
+2001,Prince Edward Island,Crime severity index,Index,v44312479,75.35
+2002,Prince Edward Island,Crime severity index,Index,v44312479,85.18
+2003,Prince Edward Island,Crime severity index,Index,v44312479,91.03
+2004,Prince Edward Island,Crime severity index,Index,v44312479,81.95
+2005,Prince Edward Island,Crime severity index,Index,v44312479,76.84
+2006,Prince Edward Island,Crime severity index,Index,v44312479,71.79
+2007,Prince Edward Island,Crime severity index,Index,v44312479,64.06
+2008,Prince Edward Island,Crime severity index,Index,v44312479,68.67
+2009,Prince Edward Island,Crime severity index,Index,v44312479,66.35
+2010,Prince Edward Island,Crime severity index,Index,v44312479,66.36
+2011,Prince Edward Island,Crime severity index,Index,v44312479,67.26
+2012,Prince Edward Island,Crime severity index,Index,v44312479,73.6
+2013,Prince Edward Island,Crime severity index,Index,v44312479,65.31
+2014,Prince Edward Island,Crime severity index,Index,v44312479,55.75
+2015,Prince Edward Island,Crime severity index,Index,v44312479,50.63
+2016,Prince Edward Island,Crime severity index,Index,v44312479,49.36
+2017,Prince Edward Island,Crime severity index,Index,v44312479,46.09
+2018,Prince Edward Island,Crime severity index,Index,v44312479,54.65
+2019,Prince Edward Island,Crime severity index,Index,v44312479,64.94
+2020,Prince Edward Island,Crime severity index,Index,v44312479,58.01
+2021,Prince Edward Island,Crime severity index,Index,v44312479,57.13
+2022,Prince Edward Island,Crime severity index,Index,v44312479,61.89
+2023,Prince Edward Island,Crime severity index,Index,v44312479,73.87
+2024,Prince Edward Island,Crime severity index,Index,v44312479,72.59
+2000,Quebec,Crime severity index,Index,v44312509,101.78
+2001,Quebec,Crime severity index,Index,v44312509,96.59
+2002,Quebec,Crime severity index,Index,v44312509,93.54
+2003,Quebec,Crime severity index,Index,v44312509,92.93
+2004,Quebec,Crime severity index,Index,v44312509,90.34
+2005,Quebec,Crime severity index,Index,v44312509,89.92
+2006,Quebec,Crime severity index,Index,v44312509,91.0
+2007,Quebec,Crime severity index,Index,v44312509,84.68
+2008,Quebec,Crime severity index,Index,v44312509,83.04
+2009,Quebec,Crime severity index,Index,v44312509,81.47
+2010,Quebec,Crime severity index,Index,v44312509,75.99
+2011,Quebec,Crime severity index,Index,v44312509,73.35
+2012,Quebec,Crime severity index,Index,v44312509,70.69
+2013,Quebec,Crime severity index,Index,v44312509,62.67
+2014,Quebec,Crime severity index,Index,v44312509,57.66
+2015,Quebec,Crime severity index,Index,v44312509,56.95
+2016,Quebec,Crime severity index,Index,v44312509,56.62
+2017,Quebec,Crime severity index,Index,v44312509,57.86
+2018,Quebec,Crime severity index,Index,v44312509,56.63
+2019,Quebec,Crime severity index,Index,v44312509,55.91
+2020,Quebec,Crime severity index,Index,v44312509,51.75
+2021,Quebec,Crime severity index,Index,v44312509,56.79
+2022,Quebec,Crime severity index,Index,v44312509,60.33
+2023,Quebec,Crime severity index,Index,v44312509,62.4
+2024,Quebec,Crime severity index,Index,v44312509,63.01
+2000,Saskatchewan,Crime severity index,Index,v44312635,169.43
+2001,Saskatchewan,Crime severity index,Index,v44312635,176.37
+2002,Saskatchewan,Crime severity index,Index,v44312635,175.74
+2003,Saskatchewan,Crime severity index,Index,v44312635,199.53
+2004,Saskatchewan,Crime severity index,Index,v44312635,192.29
+2005,Saskatchewan,Crime severity index,Index,v44312635,181.35
+2006,Saskatchewan,Crime severity index,Index,v44312635,170.51
+2007,Saskatchewan,Crime severity index,Index,v44312635,164.7
+2008,Saskatchewan,Crime severity index,Index,v44312635,152.54
+2009,Saskatchewan,Crime severity index,Index,v44312635,149.5
+2010,Saskatchewan,Crime severity index,Index,v44312635,148.15
+2011,Saskatchewan,Crime severity index,Index,v44312635,143.62
+2012,Saskatchewan,Crime severity index,Index,v44312635,138.8
+2013,Saskatchewan,Crime severity index,Index,v44312635,126.54
+2014,Saskatchewan,Crime severity index,Index,v44312635,125.04
+2015,Saskatchewan,Crime severity index,Index,v44312635,138.33
+2016,Saskatchewan,Crime severity index,Index,v44312635,151.44
+2017,Saskatchewan,Crime severity index,Index,v44312635,143.55
+2018,Saskatchewan,Crime severity index,Index,v44312635,141.42
+2019,Saskatchewan,Crime severity index,Index,v44312635,150.68
+2020,Saskatchewan,Crime severity index,Index,v44312635,144.06
+2021,Saskatchewan,Crime severity index,Index,v44312635,149.99
+2022,Saskatchewan,Crime severity index,Index,v44312635,156.58
+2023,Saskatchewan,Crime severity index,Index,v44312635,162.17
+2024,Saskatchewan,Crime severity index,Index,v44312635,153.85
+2000,Yukon,Crime severity index,Index,v44312695,267.74
+2001,Yukon,Crime severity index,Index,v44312695,248.83
+2002,Yukon,Crime severity index,Index,v44312695,263.88
+2003,Yukon,Crime severity index,Index,v44312695,258.69
+2004,Yukon,Crime severity index,Index,v44312695,245.46
+2005,Yukon,Crime severity index,Index,v44312695,199.41
+2006,Yukon,Crime severity index,Index,v44312695,180.43
+2007,Yukon,Crime severity index,Index,v44312695,186.25
+2008,Yukon,Crime severity index,Index,v44312695,182.79
+2009,Yukon,Crime severity index,Index,v44312695,180.86
+2010,Yukon,Crime severity index,Index,v44312695,171.0
+2011,Yukon,Crime severity index,Index,v44312695,154.7
+2012,Yukon,Crime severity index,Index,v44312695,155.99
+2013,Yukon,Crime severity index,Index,v44312695,169.38
+2014,Yukon,Crime severity index,Index,v44312695,187.28
+2015,Yukon,Crime severity index,Index,v44312695,182.97
+2016,Yukon,Crime severity index,Index,v44312695,185.88
+2017,Yukon,Crime severity index,Index,v44312695,184.29
+2018,Yukon,Crime severity index,Index,v44312695,172.62
+2019,Yukon,Crime severity index,Index,v44312695,213.59
+2020,Yukon,Crime severity index,Index,v44312695,215.82
+2021,Yukon,Crime severity index,Index,v44312695,219.66
+2022,Yukon,Crime severity index,Index,v44312695,213.53
+2023,Yukon,Crime severity index,Index,v44312695,218.58
+2024,Yukon,Crime severity index,Index,v44312695,209.24
