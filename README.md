@@ -54,4 +54,6 @@ python -m pip install -r requirements-charts.txt
 python scripts/plot_national_csi.py
 ```
 
+The [analysis notebook](Analysis/02_Analysis.ipynb) provides supporting charts. Run it with `Analysis/` as the working directory. The regional trend and change charts use the common 2000–2024 window.
+
 The commands use the [committed cleaned CSV](Clean%20Data/crime_severity_cleaned.csv). A raw rebuild requires the original archived export, which is absent from this checkout. See the [source checks](docs/csi-evidence.md) and [analysis harness](docs/data-analysis-harness.md) for evidence and reproduction details.
